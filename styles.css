@@ -245,6 +245,49 @@ main { flex: 1; }
 .activity-list p { margin: 0; }
 .next-step { font-weight: 600; }
 
+/* 8c. Projects page -------------------------------------- */
+.projects { padding-block: 1.5rem 4rem; }
+.project {
+  display: grid;
+  grid-template-columns: 1.05fr 1fr;
+  gap: 2.5rem;
+  align-items: center;
+  padding: 2.5rem 0;
+  border-bottom: 1px solid var(--line);
+}
+.project:last-of-type { border-bottom: 0; }
+.project:nth-of-type(even) .project-image { order: 2; }
+.project-image { margin: 0; }
+.project-image img {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 8 / 5;
+  object-fit: cover;
+  background: var(--surface);
+  border: 4px solid var(--surface);
+  border-radius: var(--radius);
+  box-shadow: 8px 8px 0 var(--highlight);
+}
+.project-body h2 { margin-bottom: 0.4em; }
+.tags { display: flex; flex-wrap: wrap; gap: 0.4rem; list-style: none; margin: 0 0 1rem; padding: 0; }
+.tags li {
+  padding: 0.15rem 0.7rem;
+  background: var(--ink);
+  color: #fff;
+  border-radius: 6px;
+  font-size: 0.85rem;
+}
+.project-links { margin: 0; font-weight: 600; }
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
+
 /* 9. Responsive ------------------------------------------ */
 @media (max-width: 760px) {
   .nav-toggle { display: block; }
@@ -265,6 +308,8 @@ main { flex: 1; }
   .hero-photo { max-width: 260px; order: -1; }
   .highlight-list a { grid-template-columns: 1fr; gap: 0.2rem; }
   .about-block { grid-template-columns: 1fr; gap: 1rem; padding: 2rem 0; }
+  .project { grid-template-columns: 1fr; gap: 1.5rem; }
+  .project:nth-of-type(even) .project-image { order: 0; }
 }
 
 @media (prefers-reduced-motion: reduce) {
