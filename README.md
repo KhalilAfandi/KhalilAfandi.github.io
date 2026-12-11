@@ -1,10 +1,12 @@
-# YOUR NAME | Personal Portfolio
+# Khalil Afandi | Personal Portfolio
 
-Personal portfolio website for **SITE 1101: Principles of Information Systems** (Project 04).
+Personal portfolio of Khalil Afandi, a first-year Computer Science student at ADA University in Baku, Azerbaijan.
+Built for **SITE 1101: Principles of Information Systems** (Project 04).
 Built with plain HTML, CSS, and vanilla JavaScript, tracked with Git, and hosted on GitHub Pages.
 
-**Live site:** https://KhalilAfandi.github.io/YOUR_REPO_NAME/
-(if the repository is named `KhalilAfandi.github.io`, the URL is https://KhalilAfandi.github.io)
+**Live site:** https://KhalilAfandi.github.io
+
+**Repository:** https://github.com/KhalilAfandi/KhalilAfandi.github.io
 
 ## Pages
 
@@ -47,9 +49,9 @@ Reaching the final level shows links to the projects and this repository.
 
 ## Projects included
 
-- **Project 1:** [one-line description]
-- **Project 2: Hour of Code:** [one-line description]
-- **Project 3: Robotics:** [one-line description]
+- **Project 1: First Course Project:** my first graded project at ADA University and the start of my test-as-you-go habit.
+- **Project 2: Hour of Code:** an Hour of Code activity covering sequencing, loops, conditionals, and debugging.
+- **Project 3: Robotics:** a line-following robot programmed and tested with a student team in the university robotics lab.
 
 ## Run locally
 
