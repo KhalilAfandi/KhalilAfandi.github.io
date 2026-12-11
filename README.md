@@ -14,7 +14,7 @@ Built with plain HTML, CSS, and vanilla JavaScript, tracked with Git, and hosted
 | --- | --- |
 | `index.html` | Home: profile photo, short intro, quick links |
 | `about.html` | Background, education timeline, skills, activities outside this course |
-| `projects.html` | Project 1, Project 2 (Hour of Code), Project 3 (Robotics), with a ready-to-copy block for more |
+| `projects.html` | Project 1 (Red Light Circuit), Project 2 (Hour of Code), Project 3 (Robotics), each with a video |
 | `resume.html` | Interactive quest-style resume (bonus feature) |
 
 ## Interactive resume
@@ -49,8 +49,8 @@ Reaching the final level shows links to the projects and this repository.
 
 ## Projects included
 
-- **Project 1: First Course Project:** my first graded project at ADA University and the start of my test-as-you-go habit.
-- **Project 2: Hour of Code:** an Hour of Code activity covering sequencing, loops, conditionals, and debugging.
+- **Project 1: Red Light Circuit:** my first project at ADA, a circuit with resistors and transistors that turns on a red light.
+- **Project 2: Hour of Code:** teaching Hour of Code to kids at my old school.
 - **Project 3: Robotics:** a line-following robot programmed and tested with a student team in the university robotics lab.
 
 ## Run locally
