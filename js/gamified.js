@@ -106,7 +106,7 @@
     return Object.values(state.done).reduce((sum, kind) => {
       if (kind === "first") return sum + XP_DONE + XP_FIRST_TRY;
       if (kind === "later") return sum + XP_DONE;
-      return sum + XP_DONE; // "revealed" counts as a normal completion
+      return sum + XP_DONE + XP_FIRST_TRY; // "revealed" counts as a full completion
     }, 0);
   }
 
