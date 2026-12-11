@@ -7,6 +7,7 @@ document.addEventListener("DOMContentLoaded", () => {
   highlightActiveLink();
   setFooterYear();
   setupThemePicker();
+  setupVideos();
 });
 
 /* ---------- Navigation ---------- */
@@ -195,4 +196,24 @@ function readSetting() {
 
 function saveSetting(value) {
   try { localStorage.setItem(THEME_KEY, String(value)); } catch (error) { /* ignore */ }
+}
+
+
+/* ---------- Project videos ----------
+   Each video shows a thumbnail first; the YouTube player only loads on click. */
+
+function setupVideos() {
+  document.querySelectorAll(".project-video").forEach((box) => {
+    const button = box.querySelector(".video-play");
+    const id = box.dataset.video;
+    if (!button || !id) return;
+    button.addEventListener("click", () => {
+      const frame = document.createElement("iframe");
+      frame.src = "https://www.youtube-nocookie.com/embed/" + id + "?autoplay=1&rel=0";
+      frame.title = button.getAttribute("aria-label").replace("Play video: ", "");
+      frame.allow = "autoplay; encrypted-media; picture-in-picture; fullscreen";
+      frame.allowFullscreen = true;
+      button.replaceWith(frame);
+    });
+  });
 }
