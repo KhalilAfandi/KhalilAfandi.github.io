@@ -3,8 +3,8 @@
 Personal portfolio website for **SITE 1101: Principles of Information Systems** (Project 04).
 Built with plain HTML, CSS, and vanilla JavaScript, tracked with Git, and hosted on GitHub Pages.
 
-**Live site:** https://YOUR_GITHUB_USERNAME.github.io/YOUR_REPO_NAME/
-(if the repository is named `YOUR_GITHUB_USERNAME.github.io`, the URL is https://YOUR_GITHUB_USERNAME.github.io)
+**Live site:** https://KhalilAfandi.github.io/YOUR_REPO_NAME/
+(if the repository is named `KhalilAfandi.github.io`, the URL is https://KhalilAfandi.github.io)
 
 ## Pages
 
